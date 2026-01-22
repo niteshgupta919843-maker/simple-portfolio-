@@ -1,0 +1,100 @@
+
+.contact-section {
+ 
+  padding: 80px 20px;
+  background: transparent;
+}
+
+.contact-section .contact-card {
+  max-width: 900px;
+  margin: auto;
+  background: #ffffff;
+  padding: 60px;
+  border-radius: 10px;
+}
+
+.contact-section h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 28px;
+  color: #1f2933;
+}
+
+.contact-section .contact-content {
+  display: flex;
+  gap: 60px;
+}
+
+/* LEFT INFO */
+.contact-section .contact-info {
+  flex: 1;
+}
+
+.contact-section .info-item {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.contact-section .icon {
+  font-size: 22px;
+  color: #f39c12;
+}
+
+.contact-section .info-item h4 {
+  margin-bottom: 4px;
+  color: #1f2933;
+}
+
+.contact-section .info-item p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* FORM */
+.contact-section .contact-form {
+  flex: 1.2;
+}
+
+.contact-section .contact-form input,
+.contact-section .contact-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  outline: none;
+  font-size: 14px;
+}
+
+.contact-section .contact-form textarea {
+  height: 120px;
+  resize: none;
+}
+
+.contact-section .contact-form button {
+  width: 100%;
+  padding: 14px;
+  background: #f39c12;
+  border: none;
+  color: #fff;
+  font-size: 14px;
+  letter-spacing: 1px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.contact-section .contact-form button:hover {
+  opacity: 0.9;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .contact-section .contact-content {
+    flex-direction: column;
+  }
+
+  .contact-section .contact-card {
+    padding: 40px 25px;
+  }
+}
